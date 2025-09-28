@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CAFE & RELAXATION</title>
+    <!-- Tailwind -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@400;700&family=Playfair+Display:wght@400;700&display=swap" rel="stylesheet">
+    <!-- 外部CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-gray-100">
+
+    <!-- Header -->
+    <header class="fixed top-0 left-0 w-full z-50 bg-white bg-opacity-80 backdrop-blur-sm shadow-md p-4">
+  <nav class="flex justify-between items-center max-w-7xl mx-auto">
+    <a href="#home" class="font-playfair text-2xl font-bold text-[#8B4513]">Cafe & Co.</a>
+
+    <!-- ハンバーガーメニューのボタン -->
+    <button id="menu-btn" class="md:hidden text-3xl focus:outline-none">
+      ☰
+    </button>
+
+    <!-- メニュー（PCは表示、スマホは非表示） -->
+    <ul id="menu" class="hidden md:flex space-x-6 text-[#4C3C3C] text-lg font-bold">
+      <li><a href="#about" class="hover:text-[#D3B997] transition-colors duration-200">ABOUT</a></li>
+      <li><a href="#menu" class="hover:text-[#D3B997] transition-colors duration-200">MENU</a></li>
+      <li><a href="#gallery" class="hover:text-[#D3B997] transition-colors duration-200">GALLERY</a></li>
+      <li><a href="#contact" class="hover:text-[#D3B997] transition-colors duration-200">CONTACT</a></li>
+    </ul>
+  </nav>
+</header>
+
+
+    <!-- Main Visual -->
+    <section id="home" class="main-hero">
+        <img src="latteart_01.jpg" alt="Latte Art Coffee" class="hero-image">
+        <div class="hero-content">
+            <h1 class="font-playfair text-5xl md:text-7xl font-bold mb-4">A Taste of Serenity</h1>
+            <p class="text-xl md:text-2xl font-light">日常から少し離れて、心安らぐひとときを。</p>
+        </div>
+    </section>
+    
+    <!-- About -->
+    <section id="about" class="section bg-white bg-opacity-90 shadow-lg my-8 md:my-16">
+        <div class="flex flex-col items-center">
+            <h2 class="section-title">ABOUT</h2>
+        </div>
+        <div class="card mt-4">
+            <p class="text-center md:text-left text-lg leading-relaxed">
+                わたしたちのカフェは、都会の喧騒から離れた小さな隠れ家です。
+                一杯一杯丁寧に淹れる<strong>スペシャルティコーヒー</strong>と、<strong>手作りの焼き菓子</strong>をご用意しております。
+                <br><br>
+                温かみのある空間で、読書をしたり、友人と語り合ったり、
+                思い思いの時間をゆっくりとお過ごしください。心安らぐひとときをお約束します。
+            </p>
+        </div>
+    </section>
+
+    <!-- Menu -->
+    <section id="menu" class="section">
+        <div class="flex flex-col items-center">
+            <h2 class="section-title">MENU</h2>
+        </div>
+        <div class="card mt-4 p-6">
+            <h3 class="text-2xl font-bold text-[#8B4513] mb-4 border-b pb-2">COFFEE & DRINKS</h3>
+            <div class="space-y-2 text-left text-lg">
+                <div class="flex justify-between border-b border-dashed pb-1"><span class="font-medium">ブレンドコーヒー</span><span>\450</span></div>
+                <div class="flex justify-between border-b border-dashed pb-1"><span class="font-medium">カフェラテ (Hot/Ice)</span><span>\550</span></div>
+                <div class="flex justify-between border-b border-dashed pb-1"><span class="font-medium">カプチーノ</span><span>\550</span></div>
+                <div class="flex justify-between border-b border-dashed pb-1"><span class="font-medium">本日のスペシャルティ</span><span>\650</span></div>
+                <div class="flex justify-between border-b border-dashed pb-1"><span class="font-medium">自家製レモネード</span><span>\580</span></div>
+            </div>
+            <h3 class="text-2xl font-bold text-[#8B4513] mt-8 mb-4 border-b pb-2">SWEETS & FOOD</h3>
+            <div class="space-y-2 text-left text-lg">
+                <div class="flex justify-between border-b border-dashed pb-1"><span class="font-medium">パイナップルケーキ</span><span>\750</span></div>
+                <div class="flex justify-between border-b border-dashed pb-1"><span class="font-medium">濃厚チーズケーキ</span><span>\680</span></div>
+                <div class="flex justify-between border-b border-dashed pb-1"><span class="font-medium">クロックムッシュ</span><span>\850</span></div>
+                <div class="flex justify-between border-b border-dashed pb-1"><span class="font-medium">アフォガート</span><span>\600</span></div>
+            </div>
+            <p class="mt-6 text-center text-sm text-[#4C3C3C] opacity-80">
+                表示価格は全て税込みです。
+            </p>
+        </div>
+    </section>
+
+    <!-- Gallery -->
+    <section id="gallery" class="section bg-white bg-opacity-90 shadow-lg my-8 md:my-16">
+        <div class="flex flex-col items-center">
+            <h2 class="section-title">GALLERY</h2>
+        </div>
+        <div class="grid-gallery mt-4">
+            <div class="gallery-item card p-0 hover:translate-y-0 hover:shadow-lg">
+                <img src="interior.jpg" alt="Interior Data" class="first-image">
+            </div>
+            <div class="gallery-item card p-0 hover:translate-y-0 hover:shadow-lg">
+                <img src="latteart_02.jpg" alt="Latte Art Coffee" class="second-image">
+            </div>
+            <div class="gallery-item card p-0 hover:translate-y-0 hover:shadow-lg">
+                <img src="sweets.jpg" alt="Sweets Art" class="third-image">
+            </div>
+        </div>
+        <div class="mt-8 text-center text-lg text-[#4C3C3C]">
+            <p>こだわりの内装や、季節限定のメニュー写真をご覧ください。</p>
+        </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="section text-center">
+        <div class="flex flex-col items-center">
+            <h2 class="section-title">CONTACT</h2>
+        </div>
+        <div class="card mt-4">
+            <p class="text-lg font-bold">営業時間</p>
+            <p>火曜日〜日曜日: 9:00 - 18:00</p>
+            <p>月曜日: 定休日</p>
+            <br>
+            <p class="text-lg font-bold">住所</p>
+            <p>〒123-4567 大阪府大阪市カフェ町1-2-3</p>
+            <br>
+            <p class="text-lg font-bold">電話番号</p>
+            <p>03-1234-5678</p>
+            <br>
+            <div class="flex justify-center space-x-4">
+                <a href="#" class="text-[#8B4513] hover:text-[#D3B997] transition-colors">Instagram</a>
+                <a href="#" class="text-[#8B4513] hover:text-[#D3B997] transition-colors">Twitter</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-[#8B4513] text-white text-center p-6">
+        <p>&copy; 2025 Cafe & Co. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>
